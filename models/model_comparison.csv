@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,scam_f1,selection_score
+Logistic Regression,1.0,1.0,1.0,1.0
+Complement Naive Bayes,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0,1.0
+Calibrated Linear SVM,1.0,1.0,1.0,1.0

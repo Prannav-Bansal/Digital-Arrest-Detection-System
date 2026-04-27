@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Digital Arrest Scam Detector</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="intro">
+        <p class="eyebrow">AI scam safety checker</p>
+        <h1>Digital Arrest Scam Detector</h1>
+        <p class="summary">
+          Analyze messages for urgency, threats, authority impersonation, and payment pressure.
+        </p>
+      </section>
+
+      <section class="workspace">
+        <div class="input-panel">
+          <label for="message">Message or transcript</label>
+          <textarea id="message" placeholder="Paste a suspicious message here...">You are under digital arrest by CBI. Transfer INR 50000 immediately to avoid jail.</textarea>
+          <div class="actions">
+            <button id="checkButton">Check Message</button>
+            <button id="clearButton" class="secondary">Clear</button>
+          </div>
+        </div>
+
+        <div class="result-panel" aria-live="polite">
+          <div class="score-ring">
+            <span id="score">--</span>
+            <small>Risk score</small>
+          </div>
+          <div class="result-copy">
+            <p id="label" class="label">Waiting for input</p>
+            <p id="alert" class="alert">Paste a message and run the checker.</p>
+            <div class="meter"><span id="meterFill"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="details">
+        <div>
+          <h2>Risk Words</h2>
+          <div id="terms" class="chips"></div>
+        </div>
+        <div>
+          <h2>Model Confidence</h2>
+          <div id="probabilities" class="probabilities"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
